@@ -370,6 +370,7 @@ lib/kubevirt.rb
 lib/kubevirt/api/default_api.rb
 lib/kubevirt/api_client.rb
 lib/kubevirt/api_error.rb
+lib/kubevirt/api_model_base.rb
 lib/kubevirt/configuration.rb
 lib/kubevirt/models/k8s_io_api_core_v1_affinity.rb
 lib/kubevirt/models/k8s_io_api_core_v1_downward_api_volume_file.rb
